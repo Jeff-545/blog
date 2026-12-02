@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
+                "file": "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "沃伦·巴菲特2026年12月1日去世，享年96岁"
+              "title": "【MAF】Microsoft Agent Framework"
             }
           }
         ]
@@ -160,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
+                "file": "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,12 +190,26 @@
   },
   "active": "5b5561a2dbd645e2",
   "lastOpenFiles": [
-    "content/posts/03 Working/AI 时代/AI 时代，做Hold住全局的人.md",
-    "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
-    "content/posts/01 Investment/People",
+    "content/posts/02 Techknowledge/Agent Dev/【DotNet】.Net11.md",
+    "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
     "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
     "content/posts/02 Techknowledge/Hugo/【Hugo】用 GitHub Pages 和 Hugo 搭建个人博客.md",
-    "content/template/template-post.md",
+    "content/posts/03 Working/Agile Project/敏捷项目“需求层级”与“功能层级”的对应.md",
+    "content/posts/03 Working/AI 时代/AI 时代，做Hold住全局的人.md",
+    "content/posts/01 Investment/People/本杰明·格雷厄姆.md",
+    "content/posts/01 Investment/People/彼得·林奇.md",
+    "content/posts/01 Investment/People/霍华德·马克斯.md",
+    "content/posts/01 Investment/People/吉姆·西蒙斯.md",
+    "content/posts/01 Investment/People/乔治·索罗斯.md",
+    "content/posts/01 Investment/People/苏世民.md",
+    "content/posts/01 Investment/People/瑞·达利欧.md",
+    "content/posts/01 Investment/People/沃伦·巴菲特.md",
+    "archetypes/template-post.md",
+    "archetypes/default.md",
+    "themes/clarity/layouts/_markup/render-codeblock-mermaid.html",
+    "themes/clarity/layouts/_markup",
+    "content/posts/03 Working/Agile Project",
+    "content/posts/01 Investment/People",
     "content/posts/03 Working/AI 时代",
     "content/posts/03 Working",
     "content/template",
@@ -203,9 +217,6 @@
     "public/posts/02-techknowledge/hugo/hugo用-github-pages-和-hugo-搭建个人博客/index.html",
     "public/posts/02-techknowledge/hugo/hugo用-github-pages-和-hugo-搭建个人博客",
     "docs/increments/2026-10-16-front-matter-yaml.md",
-    "public/tags/自动部署/page/1/index.html",
-    "public/tags/博客搭建/page/1/index.html",
-    "public/tags/github-pages/page/1/index.html",
     "content/posts/02 Techknowledge/Agent Use/Pi/【Pi Agent】常用的技能、插件、包.md",
     "content/posts/02 Techknowledge/Agent Use/Pi/_index.md",
     "content/posts/02 Techknowledge/Hugo/_index.md",
@@ -215,17 +226,8 @@
     "docs/increments/2026-10-16-category-tree.md",
     "docs/increments/2026-10-16-floating-article-toc.md",
     "docs/deployment/github-pages-setup.md",
-    "docs/increments/2026-10-16.md",
-    "README.md",
     "public/images/gohugo-default-sample-hero-image.jpg",
-    "themes/ananke/tests/fixtures/site/content/posts/second.md",
-    "themes/ananke/tests/fixtures/site/content/posts/hello.md",
-    "themes/ananke/tests/fixtures/site/content/posts/_index.md",
-    "themes/ananke/tests/fixtures/site/content/about.md",
-    "themes/ananke/tests/fixtures/site/content/_index.md",
-    "themes/ananke/tests/README.md",
     "themes/ananke/static/images/gohugo-default-sample-hero-image.jpg",
-    "themes/ananke/scripts/synch-social-icons.md",
     "themes/ananke/images/tn.png",
     "themes/ananke/images/screenshot.png",
     "themes/ananke/assets/ananke/socials/zhihu.svg",
@@ -233,7 +235,6 @@
     "themes/ananke/assets/ananke/socials/yoast.svg",
     "themes/ananke/assets/ananke/socials/yelp.svg",
     "themes/ananke/assets/ananke/socials/yarn.svg",
-    "themes/ananke/assets/ananke/socials/xing.svg",
-    "themes/ananke/archetypes/default.md"
+    "themes/ananke/assets/ananke/socials/xing.svg"
   ]
 }

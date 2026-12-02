@@ -1,6 +1,6 @@
 ---
-title: '{{ replace .File.ContentBaseName "-" " " | title }}'
-date: "{{ .Date }}"
+title:
+date:
 draft: false
 categories:
 tags:

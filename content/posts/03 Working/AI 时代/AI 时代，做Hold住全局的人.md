@@ -3,7 +3,7 @@ title: AI 时代，做Hold住全局的人
 date: 2026-10-21
 draft: false
 categories:
-  - AI 时代的工作思维
+  - AI 时代
 tags:
   - 项目管理
 description: 当一个人开始具备一个团队的产出能力，我们是否应该重新思考项目分工？

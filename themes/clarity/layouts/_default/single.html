@@ -11,6 +11,12 @@
   <details class="article-toc"><summary>文章目录</summary>{{ .TableOfContents }}</details>
   {{ end }}
   <div class="prose">{{ .Content }}</div>
+  {{ if .Store.Get "hasMermaid" }}
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({ startOnLoad: true });
+    </script>
+  {{ end }}
   <footer class="article-end"><span aria-hidden="true">—</span><p>感谢阅读。</p><a href="{{ site.Home.RelPermalink }}">返回文章列表 ↗</a></footer>
 </article>
 {{ end }}

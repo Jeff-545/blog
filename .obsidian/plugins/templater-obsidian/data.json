@@ -1,7 +1,7 @@
 {
   "data_version": 2,
   "command_timeout": 5,
-  "templates_folder": "content/template",
+  "templates_folder": "archetypes",
   "templates_pairs": [],
   "trigger_on_file_creation_mode": "folder",
   "auto_jump_to_cursor": false,
@@ -11,7 +11,7 @@
   "folder_templates": [
     {
       "folder": "content/posts",
-      "template": "content/template/template-post.md"
+      "template": "archetypes/template-post.md"
     }
   ],
   "file_templates": [],

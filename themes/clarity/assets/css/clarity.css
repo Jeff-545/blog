@@ -186,6 +186,8 @@ button, a { touch-action: manipulation; }
 .prose code { font-family: var(--mono); font-size: .85em; background: var(--surface); border: 1px solid var(--line); padding: .15em .35em; border-radius: 3px; }
 .prose pre { max-width: 100%; overflow: auto; padding: 20px; background: var(--surface); border: 1px solid var(--line); font-size: 12px; line-height: 1.8; tab-size: 2; }
 .prose pre code { font-size: inherit; border: 0; padding: 0; background: transparent; color: inherit; overflow-wrap: normal; }
+.prose pre.mermaid { color-scheme: light; background: #fff; color: #222; }
+.prose pre.mermaid svg { display: block; margin-inline: auto; }
 .prose .highlight { max-width: 100%; }
 .prose .highlight pre { border-color: var(--line); }
 .prose table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 13px; }
