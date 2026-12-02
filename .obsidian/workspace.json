@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
+                "file": "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "【Pi Agent】常用的技能、插件、包"
+              "title": "沃伦·巴菲特2026年12月1日去世，享年96岁"
             }
           }
         ]
@@ -160,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
+                "file": "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,10 +190,12 @@
   },
   "active": "5b5561a2dbd645e2",
   "lastOpenFiles": [
-    "content/posts/02 Techknowledge/Hugo/【Hugo】用 GitHub Pages 和 Hugo 搭建个人博客.md",
-    "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
-    "content/template/template-post.md",
     "content/posts/03 Working/AI 时代/AI 时代，做Hold住全局的人.md",
+    "content/posts/01 Investment/People/沃伦·巴菲特2026年12月1日去世，享年96岁.md",
+    "content/posts/01 Investment/People",
+    "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
+    "content/posts/02 Techknowledge/Hugo/【Hugo】用 GitHub Pages 和 Hugo 搭建个人博客.md",
+    "content/template/template-post.md",
     "content/posts/03 Working/AI 时代",
     "content/posts/03 Working",
     "content/template",
@@ -204,7 +206,6 @@
     "public/tags/自动部署/page/1/index.html",
     "public/tags/博客搭建/page/1/index.html",
     "public/tags/github-pages/page/1/index.html",
-    "public/posts/02-techknowledge/agent-use/pi-agent常用的技能插件包/index.html",
     "content/posts/02 Techknowledge/Agent Use/Pi/【Pi Agent】常用的技能、插件、包.md",
     "content/posts/02 Techknowledge/Agent Use/Pi/_index.md",
     "content/posts/02 Techknowledge/Hugo/_index.md",
@@ -233,7 +234,6 @@
     "themes/ananke/assets/ananke/socials/yelp.svg",
     "themes/ananke/assets/ananke/socials/yarn.svg",
     "themes/ananke/assets/ananke/socials/xing.svg",
-    "themes/ananke/archetypes/default.md",
-    "themes/ananke/RELEASES.md"
+    "themes/ananke/archetypes/default.md"
   ]
 }
