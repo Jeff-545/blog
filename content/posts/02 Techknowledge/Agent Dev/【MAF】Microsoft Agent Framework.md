@@ -3,7 +3,7 @@ title: 【MAF】Microsoft Agent Framework
 date: 2026-12-02
 draft: false
 categories:
-  - Agent
+  - Agent Dev
 tags:
   - 工作流编排
   - 智能体

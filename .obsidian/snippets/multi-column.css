@@ -1,0 +1,120 @@
+/* ===============================================
+   multi-column.css - 多列布局样式文件
+   版本: 1.0.0
+   描述: 包含多列布局相关样式
+   =============================================== */
+
+/* ===============================================
+   MCL Multi Column 部分
+   作者: Faiz Khuzaimah
+   版本: 0.9.6
+   描述: 提供多列布局功能
+   =============================================== */
+
+/* === 多列布局核心功能 === */
+
+/* 设置列数的类 */
+/* 2列布局 */
+.multi-column-2 {
+    column-count: 2;
+    column-gap: 1.2rem;
+}
+
+/* 3列布局 */
+.multi-column-3 {
+    column-count: 3;
+    column-gap: 1.2rem;
+}
+
+/* 4列布局 */
+.multi-column-4 {
+    column-count: 4;
+    column-gap: 1.2rem;
+}
+
+/* 5列布局 */
+.multi-column-5 {
+    column-count: 5;
+    column-gap: 1.2rem;
+}
+
+/* 6列布局 */
+.multi-column-6 {
+    column-count: 6;
+    column-gap: 1.2rem;
+}
+
+/* 7列布局 */
+.multi-column-7 {
+    column-count: 7;
+    column-gap: 1.2rem;
+}
+
+/* 8列布局 */
+.multi-column-8 {
+    column-count: 8;
+    column-gap: 1.2rem;
+}
+
+/* 9列布局 */
+.multi-column-9 {
+    column-count: 9;
+    column-gap: 1.2rem;
+}
+
+/* 10列布局 */
+.multi-column-10 {
+    column-count: 10;
+    column-gap: 1.2rem;
+}
+
+/* 通用多列布局容器 */
+.multi-column {
+    margin-bottom: 1.2rem;
+}
+
+/* 防止元素在列之间断裂 */
+.multi-column > * {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .multi-column-2,
+    .multi-column-3,
+    .multi-column-4,
+    .multi-column-5,
+    .multi-column-6,
+    .multi-column-7,
+    .multi-column-8,
+    .multi-column-9,
+    .multi-column-10 {
+        column-count: 1;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .multi-column-3,
+    .multi-column-4,
+    .multi-column-5,
+    .multi-column-6,
+    .multi-column-7,
+    .multi-column-8,
+    .multi-column-9,
+    .multi-column-10 {
+        column-count: 2;
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .multi-column-4,
+    .multi-column-5,
+    .multi-column-6,
+    .multi-column-7,
+    .multi-column-8,
+    .multi-column-9,
+    .multi-column-10 {
+        column-count: 3;
+    }
+}

@@ -1,0 +1,80 @@
+/* ===============================================
+   images.css - 图片相关样式文件
+   版本: 1.0.0
+   描述: 包含图片居中、图片边框等常用图片样式设置
+   =============================================== */
+
+/* === 图片居中 === */
+.image-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+/* === 图片边框 === */
+.image-border img {
+    border: 2px solid var(--table-border-color);
+    border-radius: 4px;
+    padding: 4px;
+}
+
+/* === 图片阴影 === */
+.image-shadow img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* === 图片圆角 === */
+.image-rounded img {
+    border-radius: 8px;
+}
+
+/* === 图片缩放 === */
+/* 当鼠标悬停在图片上时，图片会轻微放大 */
+.image-zoom:hover img {
+    /* 放大比例为 1.02 倍 */
+    transform: scale(1.02);
+    /* 添加过渡效果，使放大过程平滑 */
+    /* transition: 属性 持续时间 缓动函数 */
+    transition: transform 0.3s ease;
+}
+
+/* === 图片点击放大 === */
+/* 设置图片默认样式 */
+.image-zoom img {
+    max-width: 100%;
+    cursor: zoom-in;
+    transition: all 0.3s ease;
+}
+
+/* 当点击图片时，图片会全屏放大 */
+.image-zoom img:active {
+    cursor: zoom-out;
+    display: block;
+    background: rgba(0,0,0,0.5);
+    max-height: calc(100% + 1px);
+    max-width: calc(100% - 20px);
+    height: calc(100% + 1px);
+    width: 100%;
+    object-fit: contain;
+    margin: -0.5px auto 0;
+    padding: 0;
+    text-align: center;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+/* === 图片尺寸设置 === */
+/* 注意：只针对实际的图片文件，避免影响到编辑器中的占位符 */
+img:not(.cm-widgetBuffer) {
+    /* 按照原始图像大小显示 */
+    width: auto;
+    /* 最小宽度 600px */
+    min-width: 600px;
+    /* 高度自动调整 */
+    height: auto;
+}

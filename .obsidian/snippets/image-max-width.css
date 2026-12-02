@@ -1,0 +1,36 @@
+/* ===============================================
+   image-max-width.css - 图片默认最大宽度
+   描述: 让笔记中的图片默认占满可用宽度，并避免超出内容区域
+   =============================================== */
+
+/* 阅读视图与编辑视图中的图片嵌入容器 */
+.markdown-preview-view .image-embed,
+.markdown-rendered .image-embed,
+.markdown-source-view .image-embed,
+.markdown-source-view .cm-embed-block,
+.cm-content .image-embed {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* 阅读视图与编辑视图中的普通图片 */
+.markdown-preview-view img,
+.markdown-source-view img,
+.markdown-rendered img,
+.cm-content img,
+.image-embed img,
+.internal-embed img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    object-fit: contain;
+}
+
+/* 避免影响编辑器内部占位元素 */
+img.cm-widgetBuffer {
+    width: auto;
+    max-width: none;
+}

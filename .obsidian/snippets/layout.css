@@ -1,0 +1,392 @@
+/* ===============================================
+   layout.css - 页面布局样式文件
+   版本: 1.0.0
+   描述: 包含页面宽度控制、宽块设置等布局相关样式
+   =============================================== */
+
+/* ===============================================
+   MCL Wide Views 部分
+   作者: Faiz Khuzaimah
+   版本: 0.9.6
+   描述: 提供页面宽度控制和宽块功能
+   =============================================== */
+
+/* === 全局宽块变量定义 === */
+/* 集中定义所有宽块相关的变量，提高可维护性 */
+body {
+    /* 宽表格设置 */
+    --wide-tbl-left-ev-adj: -4rem;
+    --wide-tbl-min-left-ev: 0.5rem;
+    --wide-tbl-width-ev: calc( var(--file-line-width) - var(--wide-tbl-left-ev-adj) );
+    
+    /* 宽 Dataview 设置 */
+    --wide-dv-left-ev-adj: -4rem;
+    --wide-dv-min-left-ev: 0.5rem;
+    --wide-dv-width-ev: calc( var(--file-line-width) - var(--wide-dv-left-ev-adj) );
+    
+    /* 宽 Callout 设置 */
+    --wide-co-left-ev-adj: -3.8rem;
+    --wide-co-min-left-ev: 0.5rem;
+    --wide-co-width-ev-adj: 4rem;
+    --wide-co-width-ev: calc(var(--file-line-width) - var(--wide-co-left-ev-adj) );
+    
+    /* 宽 Backlinks 设置 */
+    --wide-bl-left-ev-adj: 4rem;
+    --wide-bl-width-ev: calc(var(--file-line-width) + var(--wide-bl-left-ev-adj) );
+}
+
+/* 有代码 gutter 时的调整 */
+body:has(.cm-gutters) {
+    /* 宽表格调整 */
+    --wide-tbl-left-ev-adj: 1rem;
+    --wide-tbl-min-left-ev: 6rem;
+    
+    /* 宽 Dataview 调整 */
+    --wide-dv-left-ev-adj: 1.7rem;
+    --wide-dv-min-left-ev: 6.5rem;
+    
+    /* 宽 Callout 调整 */
+    --wide-co-left-ev-adj: 1.7rem;
+    --wide-co-min-left-ev: 6.5rem;
+}
+
+/* === Wide Page === */
+/* 使页面内容宽度达到100% */
+.wide-page {
+    --file-line-width: 100% !important;
+}
+
+/* 确保 wide-page 下的所有元素都使用 wide-page 的 --file-line-width 变量 */
+.wide-page * {
+    --file-line-width: 100% !important;
+}
+
+/* 为编辑视图和预览视图设置宽页面样式 */
+.wide-page.markdown-source-view .cm-sizer,
+.wide-page.markdown-preview-view .markdown-preview-sizer {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-inline: 0 !important;
+}
+
+
+/* 社区主题特殊调整 */
+/* Minimal 主题 */
+body[class*="minimal-tab-title"] .wide-page {
+    --line-width: 100%;
+    --max-width: 95%;
+    --container-table-width: var(--line-width);
+    --container-table-max-width: var(--max-width);
+}
+
+/* AnuPpuccin 主题 */
+/* 注意：AnuPpuccin 主题的设置已被注释，如需启用请取消注释 */
+
+
+/* === Adjustable RLL === */
+/* 通过 Style Settings 调整可读行长度 */
+body.is-adj-rll .view-content { --file-line-width: var(--adj-rll-max-width); }
+
+
+/* === Narrow Page === */
+/* 为禁用了 RLL 的用户提供每页的 RLL 设置 */
+.narrow-page.markdown-source-view .cm-sizer,
+.narrow-page.markdown-preview-view .markdown-preview-sizer {
+    max-width: var(--file-line-width);
+    margin-inline: auto;
+}
+
+
+/* === General Setups for Wide Blocks === */
+/* 为宽块设置容器 */
+:is(
+    .wide-table-global, .wide-dataview-global, .wide-callout-global, .wide-backlinks-global,
+    .wide-table, .wide-dataview, .wide-callout, .wide-backlinks, .wide-page
+) :is(
+    .markdown-source-view.is-readable-line-width,
+    .markdown-preview-view.is-readable-line-width
+) {
+    container-name: content-view;
+    container-type: inline-size;
+}
+
+
+/* === Wide Blocks - Wide Table === */
+/* 宽表格设置 */
+/* 变量定义已移至全局变量部分 */
+
+/* 容器查询设置 */
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    :is(.wide-table-global, .wide-table) .cm-embed-block.cm-table-widget {
+        width: calc(100cqi - 4rem);
+        margin-left: calc( max( 100cqi - var(--wide-tbl-width-ev), var(--wide-tbl-min-left-ev) ) / 2 * -1 ) !important;
+    }
+
+    /* 阅读视图 */
+    :is(.wide-table-global .markdown-preview-view, .wide-table.markdown-preview-view) div:has(> table) {
+        width: 100cqi;
+        margin-left: calc( max( 100cqi - var(--file-line-width), 1rem ) / 2 * -1 ) !important;
+    }
+    
+    /* 表格居中 */
+    :is(.wide-table-global, .wide-table) .cm-embed-block.cm-table-widget table,
+    :is(.wide-table-global .markdown-preview-view, .wide-table.markdown-preview-view) div > table
+        { margin-inline: auto; }
+}
+
+/* 社区主题特殊调整 */
+/* Minimal 主题 */
+body[class*="minimal-tab-title"] {
+    --wide-tbl-left-adj: -4rem;
+    --wide-tbl-width-adj: 2rem;
+}
+
+body[class*="minimal-tab-title"]:has(.cm-gutters) {
+    --wide-tbl-left-adj: -4rem;
+    --wide-tbl-width-adj: 0rem;
+}
+
+body[class*="minimal-tab-title"]:has(.cm-gutters).minimal-theme {
+    --wide-tbl-left-adj: 0rem;
+}
+
+/* Minimal 主题容器查询 */
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-table-global"] .markdown-source-view,
+        .wide-table.markdown-source-view
+    ) .cm-contentContainer .cm-embed-block.cm-table-widget {
+        width: calc(100cqi - 4rem) !important;
+        max-width: 100%;
+        margin-left: calc( var(--wide-tbl-left-adj) / 2 * -1 ) !important;
+    }
+    
+    /* 阅读视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-table-global"] .markdown-preview-view,
+        .wide-table.markdown-preview-view
+    ) .markdown-preview-sizer div:has(> table) {
+        width: calc(100cqi - 2rem - var(--wide-tbl-width-adj) ) !important;
+        max-width: 100%;
+        margin-left: calc( var(--wide-tbl-left-adj) / 2 * -1 ) !important;
+    }
+    
+    /* 表格居中 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-table-global"] .markdown-source-view .cm-contentContainer .cm-embed-block.cm-table-widget,
+        .wide-table.markdown-source-view .cm-contentContainer .cm-embed-block.cm-table-widget,
+        [class*="wide-table-global"] .markdown-preview-view .markdown-preview-sizer div,
+        .wide-table.markdown-preview-view .markdown-preview-sizer div
+    ) table {
+        margin-inline: auto;
+    }
+}
+
+/* Catppuccin 主题 */
+body[class*="ctp-"].is-adj-rll:not([class*="anp-default"]) { --wide-tbl-left-ev-adj: -8rem; }
+
+
+/* === Wide Blocks - Wide Dataview === */
+/* 宽 Dataview 设置 */
+/* 变量定义已移至全局变量部分 */
+
+/* 容器查询设置 */
+@container content-view (width > 50px) {
+    :is(.wide-dataview-global, .wide-dataview) .cm-preview-code-block:has(> .block-language-dataview),
+    :is(.wide-dataview-global, .wide-dataview) .cm-preview-code-block:has(> .block-language-dataviewjs) {
+        width: calc(100cqi - 4rem );
+        margin-left: calc( max( 100cqi - var(--wide-dv-width-ev), var(--wide-dv-min-left-ev) ) / 2 * -1 ) !important;
+    }
+
+    /* 阅读视图 */
+    :is(.wide-dataview-global, .wide-dataview) div:has(> .block-language-dataview),
+    :is(.wide-dataview-global, .wide-dataview) div:has(> .block-language-dataviewjs) {
+        width: 100cqi;
+        margin-left: calc( max( 100cqi - var(--file-line-width), 1rem ) / 2 * -1 ) !important;
+    }
+}
+
+/* 社区主题特殊调整 */
+/* Minimal 主题 */
+body[class*="minimal-tab-title"] {
+    --wide-dv-width-adj: 2rem;
+}
+
+body[class*="minimal-tab-title"]:has(.cm-gutters) {
+    --wide-dv-left-ev-adj: -4rem;
+    --wide-dv-width-adj: 0rem;
+}
+
+body[class*="minimal-tab-title"]:has(.cm-gutters).minimal-theme {
+    --wide-dv-left-ev-adj: 0rem;
+}
+
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-dataview-global"] .markdown-source-view,
+        .wide-dataview.markdown-source-view
+    ) .cm-contentContainer .cm-content .cm-preview-code-block:is(
+        :has(> .block-language-dataview),
+        :has(> .block-language-dataviewjs)
+    ) {
+        width: calc(100cqi - 4rem);
+        max-width: 100%;
+        margin-left: calc( var(--wide-dv-left-ev-adj) / 2 * -1 ) !important;
+    }
+    
+    /* 阅读视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-dataview-global"] .markdown-preview-view,
+        .wide-dataview.markdown-preview-view
+    ) div:is(
+        :has(> .block-language-dataview),
+        :has(> .block-language-dataviewjs)
+    ) {
+        width: calc(100cqi - 2rem - var(--wide-dv-width-adj) );
+        max-width: 100%;
+        margin-left: calc( var(--wide-dv-left-ev-adj) / 2 * -1 ) !important;
+    }
+    
+    /* 表格居中 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-dataview-global"] .markdown-source-view .cm-contentContainer .cm-content,
+        .wide-dataview.markdown-source-view .cm-contentContainer .cm-content,
+        [class*="wide-dataview-global"] .markdown-preview-view div,
+        .wide-dataview.markdown-preview-view .markdown-preview-sizer div
+    ) table {
+        width: calc( 100% );
+    }
+}
+
+/* Catppuccin 主题 */
+body[class*="ctp-"].is-adj-rll:not([class*="anp-default"]) { --wide-dv-left-ev-adj: -8rem; }
+
+
+/* === Wide Blocks - Wide Callout === */
+/* 宽 Callout 设置 */
+
+/* 主代码 - 编辑视图和阅读视图 */
+/* 变量定义已移至全局变量部分 */
+
+@container content-view (width > 50px) {
+    :is(.wide-callout-global, .wide-callout) .cm-embed-block.cm-callout {
+        width: calc( 100cqi - var(--wide-co-width-ev-adj) );
+        margin-left: calc( max( 100cqi - var(--wide-co-width-ev), var(--wide-co-min-left-ev) ) / 2 * -1 ) !important;
+    }
+    :is(.wide-callout-global, .wide-callout) .markdown-preview-sizer > div:has(> .callout) {
+        width: 100cqi;
+        margin-left: calc( max( 100cqi - var(--file-line-width), 1rem ) / 2 * -1 ) !important;
+    }
+}
+
+/* 社区主题特殊调整 */
+
+/* Minimal 主题 */
+body[class*="minimal-tab-title"] { --folding-toggle: 1; }
+body.minimal-theme { --folding-toggle: 0; }
+body.minimal-theme:not(:has(.cm-gutters)) { --folding-toggle: 1; }
+
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-callout-global"] .markdown-source-view,
+        .wide-callout.markdown-source-view
+    ) .cm-contentContainer .cm-content .cm-embed-block.cm-callout {
+        width: calc(100cqi - 4rem);
+        max-width: 100%;
+        margin-left: calc( var(--folding-offset) * var(--folding-toggle) ) !important;
+    }
+    
+    /* 阅读视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-callout-global"] .markdown-preview-view,
+        .wide-callout.markdown-preview-view
+    ) .markdown-preview-sizer > div:has(> .callout) {
+        width: calc(100cqi - 2rem - 2rem * var(--folding-toggle) );
+        max-width: calc(100% - 0rem);
+        margin-left: calc( var(--folding-offset) * var(--folding-toggle) ) !important;
+    }
+}
+
+/* AnuPpuccin 主题 */
+body[class*="anp-"] { --wide-co-width-ev-adj: 3.5rem; }
+
+/* Catppuccin 主题 */
+body[class*="ctp-"].is-adj-rll:not([class*="anp-default"]) { --wide-co-left-ev-adj: -7.8rem; }
+
+
+/* === Wide Blocks - Wide Page === */
+/* 宽页面设置 */
+
+/* 主代码 - 编辑视图和阅读视图 */
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    .wide-page .cm-sizer {
+        width: 100cqi !important;
+        max-width: 100% !important;
+        margin-inline: 0 !important;
+    }
+
+    /* 阅读视图 */
+    .wide-page .markdown-preview-sizer {
+        width: 100cqi !important;
+        max-width: 100% !important;
+        margin-inline: 0 !important;
+    }
+}
+
+/* === Wide Blocks - Wide Backlinks === */
+/* 宽 Backlinks 设置 */
+
+/* 主代码 - 编辑视图和阅读视图 */
+/* 变量定义已移至全局变量部分 */
+
+@container content-view (width > 50px) {
+    :is(.wide-backlinks-global, .wide-backlinks.markdown-source-view) .embedded-backlinks {
+        width: calc(100cqi - 3.5rem);
+        margin-left: calc( max( 100cqi - var(--wide-bl-width-ev), 1rem ) / 2 * -1 );
+    }
+    :is(.wide-backlinks-global, .wide-backlinks.markdown-preview-view) .embedded-backlinks {
+        width: calc(100cqi - 0rem);
+        margin-left: calc( max( 100cqi - var(--file-line-width), 1rem ) / 2 * -1 );
+    }
+}
+
+/* 社区主题特殊调整 */
+
+/* Minimal 主题 */
+body[class*="minimal-tab-title"] {
+    --wide-bl-width-adj: 4rem;
+}
+
+body[class*="minimal-tab-title"]:has(.cm-gutters) {
+    --wide-bl-width-adj: 0rem;
+}
+
+@container content-view (width > 50px) {
+    /* 编辑视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-backlinks-global"] .markdown-source-view,
+        .wide-backlinks.markdown-source-view
+    ) .cm-sizer .embedded-backlinks {
+        width: calc(100cqi - 4.5rem);
+        max-width: unset;
+        margin-left: calc( var(--wide-bl-width-adj) / 2 * 1 ) !important;
+    }
+    
+    /* 阅读视图 */
+    body[class*="minimal-tab-title"] :is(
+        [class*="wide-backlinks-global"] .markdown-preview-view,
+        .wide-backlinks.markdown-preview-view
+    ) .embedded-backlinks {
+        width: calc( 100cqi - 2rem - var(--wide-bl-width-adj)/2 );
+        margin-left: calc( max( 100cqi - var(--line-width) - var(--wide-bl-width-adj) , 4rem ) / 2 * -1 ) !important;
+    }
+}
+
+/* Catppuccin 主题 */
+body[class*="ctp-"].is-adj-rll:not([class*="anp-default"]) { --wide-bl-left-ev-adj: 13.5rem; }
+

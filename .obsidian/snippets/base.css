@@ -1,0 +1,110 @@
+/* ===============================================
+   base.css - 基础样式文件
+   版本: 1.0.0
+   描述: 包含全局变量、基础元素样式等
+   =============================================== */
+
+/* 全局变量定义 */
+body {
+    /* 设置表格标题行 */
+    --table-header-background: #cc2323;
+    --table-header-background-hover: var(--table-header-background);
+    --table-header-color: #fff3c4;
+    --table-header-strong-color: var(--table-header-color);
+    --strong-color: #ff0000;
+
+    /* 设置表格边框 */
+    --table-border-width: 1px;
+    --table-border-color: var(--table-header-background);
+    --table-row-last-border-width: var(--table-header-background);
+
+
+    /* 设置内链接字体颜色 */
+    --link-color: #8e0202;
+
+    /* 左下角系统按钮位置 */
+    --left-ribbon-bottom-buttons-x: 0px;
+    --left-ribbon-bottom-buttons-y: 0px;
+}
+
+/* 隐藏滚动条 */
+::-webkit-scrollbar {
+    display:none;
+}
+
+/* 调整左下角三个系统按钮的位置 */
+.workspace-ribbon.mod-left .side-dock-settings {
+    transform: translate(
+        var(--left-ribbon-bottom-buttons-x),
+        var(--left-ribbon-bottom-buttons-y)
+    );
+}
+
+/* 设置文档标题 */
+.inline-title {
+    text-align: center;
+    border-bottom: 2px solid #ee1313;
+    padding-bottom: 0.1em;
+}
+
+/* 编辑器行样式 */
+.cm-line {
+    /* 行间距 */
+    line-height: 1.8;
+
+    /* 字间距 */
+    letter-spacing: 1px;
+}
+
+/* 加粗文本样式 */
+.markdown-source-view.mod-cm6 .cm-strong,
+.markdown-source-view.mod-cm6 .cm-line .cm-strong {
+    color: var(--strong-color) !important;
+    font-weight: bolder;
+}
+
+/* 阅读模式加粗文本样式 */
+.markdown-preview-view strong,
+.markdown-rendered strong {
+    color: var(--strong-color) !important;
+    font-weight: bolder;
+}
+
+/* 统一表格表头在编辑/预览中的颜色 */
+.markdown-preview-view table thead th,
+.markdown-source-view.mod-cm6 .cm-table-widget table thead th {
+    background-color: var(--table-header-background);
+    color: var(--table-header-color);
+}
+
+/* 表头单元格内所有文本统一继承表头颜色，避免被语法高亮覆盖 */
+.markdown-preview-view table thead th *,
+.markdown-source-view.mod-cm6 .cm-table-widget table thead th * {
+    color: inherit !important;
+}
+
+/* 表头内的加粗文字继承表头文字色，避免出现红底绿字 */
+.markdown-preview-view table thead th strong,
+.markdown-source-view.mod-cm6 .cm-table-widget table thead th .cm-strong {
+    color: var(--table-header-strong-color) !important;
+}
+
+/* Advanced Tables 源码编辑模式：首行（表头行）统一为表头配色 */
+.markdown-source-view.mod-cm6 .HyperMD-table-row.HyperMD-table-row-0 {
+    background-color: var(--table-header-background);
+    color: var(--table-header-color);
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-table-row.HyperMD-table-row-0 * {
+    color: inherit !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-table-row.HyperMD-table-row-0 .cm-strong {
+    color: var(--table-header-strong-color) !important;
+}
+
+/* 设置表格整体居中 */
+table {
+    margin-left: auto;
+    margin-right: auto;
+}

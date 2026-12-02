@@ -1,4 +1,12 @@
 {
   "showRibbon": true,
-  "textFontFamily": "Hannotate SC"
+  "textFontFamily": "Hannotate SC",
+  "enabledCssSnippets": [
+    "base",
+    "image-max-width",
+    "images",
+    "layout",
+    "multi-column",
+    "underline"
+  ]
 }

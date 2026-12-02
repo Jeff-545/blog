@@ -1,0 +1,26 @@
+/* ===============================================
+   underline.css - 下划线样式
+   描述: 配合 Wrap with shortcuts 插件使用
+   =============================================== */
+
+/* 下划线样式 */
+.underline {
+    text-decoration: underline;
+    /* 设置下划线的颜色 */
+    text-decoration-color: #cc2323;
+    /* 设置下划线的粗细 */
+    text-decoration-thickness: 2px;
+    /* 设置下划线的偏离值 */
+    text-underline-offset: 5px;
+}
+
+/* 阅读模式下划线样式 */
+.markdown-preview-view .underline {
+    text-decoration: underline;
+    /* 设置下划线的颜色 */
+    text-decoration-color: #cc2323;
+    /* 设置下划线的粗细 */
+    text-decoration-thickness: 2px;
+    /* 设置下划线的偏离值 */
+    text-underline-offset: 5px;
+}
