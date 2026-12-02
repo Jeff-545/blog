@@ -61,12 +61,12 @@ Microsoft Agent Framework（简称 MAF）是微软开源的开发框架，用于
 
 模型端点、部署名等值由应用通过 `IConfiguration` 读取，再传给模型客户端。Agent 的名称、指令和工作流的执行步骤也可以单独写成 YAML，由 MAF 的声明式包读取。两种方式可以一起用。比如，报销助手的指令放在 `agent.yaml`，而开发和生产环境各自的模型部署名从环境变量读取。 [微软的 Azure App Configuration 集成示例](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-ai-agent-config-dotnet)
 
-| 包 | 用途 |
-| --- | --- |
-| [`Microsoft.Extensions.Configuration`](https://learn.microsoft.com/en-us/dotnet/core/extensions/configuration) | .NET 应用配置基础包。按运行环境使用 `Microsoft.Extensions.Configuration.Json` 读取 `appsettings.json`、`Microsoft.Extensions.Configuration.EnvironmentVariables` 读取环境变量，或 `Microsoft.Extensions.Configuration.UserSecrets` 读取本地开发机上的 User Secrets。 |
-| [`Microsoft.Extensions.Configuration.AzureAppConfiguration`](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-ai-agent-config-dotnet) | 从 Azure App Configuration 读取和集中管理应用配置，也可存放 Agent 的 YAML 定义。 |
-| [`Microsoft.Agents.AI.Declarative`](https://learn.microsoft.com/en-us/agent-framework/agents/declarative) | 读取 Agent 的 YAML 定义，可通过 `CreateFromYamlAsync` 创建 Agent。 |
-| [`Microsoft.Agents.AI.Workflows.Declarative`](https://www.nuget.org/packages/Microsoft.Agents.AI.Workflows.Declarative) | 将 YAML 工作流定义转换为可执行的流程。需要调用 Foundry Agent 或 MCP 工具时，可分别使用 `Microsoft.Agents.AI.Workflows.Declarative.Foundry` 或 `Microsoft.Agents.AI.Workflows.Declarative.Mcp`。 |
+| 包                                                                                                                                                          | 用途                                                                                                                                                                                                                                   |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`Microsoft.Extensions.Configuration`](https://learn.microsoft.com/en-us/dotnet/core/extensions/configuration)                                             | .NET 应用配置基础包。<br>按运行环境使用 `Microsoft.Extensions.Configuration.Json` 读取 `appsettings.json`、`Microsoft.Extensions.Configuration.EnvironmentVariables` 读取环境变量，或 `Microsoft.Extensions.Configuration.UserSecrets` 读取本地开发机上的 User Secrets。 |
+| [`Microsoft.Extensions.Configuration.AzureAppConfiguration`](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-ai-agent-config-dotnet) | 从 Azure App Configuration 读取和集中管理应用配置，也可存放 Agent 的 YAML 定义。                                                                                                                                                                          |
+| [`Microsoft.Agents.AI.Declarative`](https://learn.microsoft.com/en-us/agent-framework/agents/declarative)                                                  | 读取 Agent 的 YAML 定义，可通过 `CreateFromYamlAsync` 创建 Agent。                                                                                                                                                                               |
+| [`Microsoft.Agents.AI.Workflows.Declarative`](https://www.nuget.org/packages/Microsoft.Agents.AI.Workflows.Declarative)                                    | 将 YAML 工作流定义转换为可执行的流程。需要调用 Foundry Agent 或 MCP 工具时，可分别使用 `Microsoft.Agents.AI.Workflows.Declarative.Foundry` 或 `Microsoft.Agents.AI.Workflows.Declarative.Mcp`。                                                                      |
 
 
 ## 从哪里开始

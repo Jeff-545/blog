@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
+                "file": "content/posts/03 Working/Agile Project/敏捷项目“需求层级”与“功能层级”的对应.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "【MAF】Microsoft Agent Framework"
+              "title": "敏捷项目“需求层级”与“功能层级”的对应"
             }
           }
         ]
@@ -160,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
+                "file": "content/posts/03 Working/Agile Project/敏捷项目“需求层级”与“功能层级”的对应.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,10 +190,10 @@
   },
   "active": "5b5561a2dbd645e2",
   "lastOpenFiles": [
-    "content/posts/02 Techknowledge/Agent Dev/【DotNet】.Net11.md",
-    "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
-    "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
     "content/posts/02 Techknowledge/Hugo/【Hugo】用 GitHub Pages 和 Hugo 搭建个人博客.md",
+    "content/posts/02 Techknowledge/Agent Use/【Pi Agent】常用的技能、插件、包.md",
+    "content/posts/02 Techknowledge/Agent Dev/【MAF】Microsoft Agent Framework.md",
+    "content/posts/02 Techknowledge/Agent Dev/【DotNet】.Net11.md",
     "content/posts/03 Working/Agile Project/敏捷项目“需求层级”与“功能层级”的对应.md",
     "content/posts/03 Working/AI 时代/AI 时代，做Hold住全局的人.md",
     "content/posts/01 Investment/People/本杰明·格雷厄姆.md",
